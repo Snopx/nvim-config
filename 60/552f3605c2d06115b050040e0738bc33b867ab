@@ -1,0 +1,31 @@
+lua/plugins/treesitter.lua
+  s_658db0f0cf86dd::t_893bef99a2510b 18
+init.lua
+  s_658db0f0cf86dd::t_3017935902b612 26-28
+lua/plugins/markdown.lua
+  s_4b8ca0def7f4fb::t_102d558439f43a 1-8
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "60552f3605c2d06115b050040e0738bc33b867ab",
+  "prompts": {},
+  "sessions": {
+    "s_4b8ca0def7f4fb": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1f706-91ff-70f2-844c-469741a61a90",
+        "model": "unknown"
+      },
+      "human_author": "fch <fang.chuhuang@yalla.com>"
+    },
+    "s_658db0f0cf86dd": {
+      "agent_id": {
+        "tool": "github-copilot-cli",
+        "id": "703692f5-d270-440d-9a4b-e30be4cf89b1",
+        "model": "claude-sonnet-5.5"
+      },
+      "human_author": "fch <fang.chuhuang@yalla.com>"
+    }
+  }
+}
