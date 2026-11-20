@@ -23,6 +23,9 @@ if not pcall(require, "lazy") then
   vim.cmd.quit()
 end
 
+-- tree-sitter CLI defaults to cl.exe on Windows; force gcc for parser builds
+vim.env.CC = "gcc"
+
 vim.opt.shell = "nu"
 vim.opt.shellcmdflag = "-c"
 vim.opt.shellredir = ">%s 2>&1"
