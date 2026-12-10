@@ -10,7 +10,7 @@ return {
     config = function(_, opts)
       require("roslyn").setup(opts)
 
-      -- ⭐ AstroNvim v5 的 LSP 注册方式
+      -- AstroNvim v7 / Neovim 0.13 LSP 注册方式
       vim.lsp.config("roslyn", {
         cmd = {
           "dotnet",
@@ -19,7 +19,7 @@ return {
           "--autoLoadProjects",
         },
         on_attach = function(client, bufnr)
-          local map = function(mode, lhs, rhs, desc) vim.keymap.set(mode, lhs, rhs, { buffer = bufnr, desc = desc }) end
+          local map = function(mode, lhs, rhs, desc) vim.keymap.set(mode, lhs, rhs, { buf = bufnr, desc = desc }) end
 
           -- ⭐ 你要的跳转键位
           map("n", "gd", vim.lsp.buf.definition, "Go to definition")
