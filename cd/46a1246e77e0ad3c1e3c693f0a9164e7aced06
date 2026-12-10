@@ -1,0 +1,29 @@
+README.md
+  s_2743e905ffc5a4::t_3c0d393f9276e1 3
+init.lua
+  s_2743e905ffc5a4::t_3c0d393f9276e1 5
+lua/lazy_setup.lua
+  s_2743e905ffc5a4::t_3c0d393f9276e1 4,11
+lua/plugins/roslyn.lua
+  s_2743e905ffc5a4::t_3c0d393f9276e1 13,22
+lazy-lock.json
+  s_2743e905ffc5a4::t_558bc4d3a67720 2
+  s_2743e905ffc5a4::t_263f5fb32a0287 46
+  s_2743e905ffc5a4::t_214c8c936a5ae3 5,22,47
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "cd46a1246e77e0ad3c1e3c693f0a9164e7aced06",
+  "prompts": {},
+  "sessions": {
+    "s_2743e905ffc5a4": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a25f02-1b2a-7203-bafa-d52ffd2b0abf",
+        "model": "group/never-stuck"
+      },
+      "human_author": "fch <fang.chuhuang@yalla.com>"
+    }
+  }
+}
