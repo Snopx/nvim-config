@@ -1,0 +1,20 @@
+lua/plugins/astrolsp.lua
+  s_d4b90924783320::t_7faa8c2e265be0 11-12
+  s_d4b90924783320::t_89ff96bb0d0802 8-10,13-29,111-120
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "3818e408491f3af7db4f5a410dbcf00b0f1c6280",
+  "prompts": {},
+  "sessions": {
+    "s_d4b90924783320": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a27d83-2cb6-7681-932f-e4712d7af15b",
+        "model": "group/never-stuck"
+      },
+      "human_author": "fch <fang.chuhuang@yalla.com>"
+    }
+  }
+}
