@@ -22,7 +22,6 @@ return {
           local map = function(mode, lhs, rhs, desc) vim.keymap.set(mode, lhs, rhs, { buf = bufnr, desc = desc }) end
 
           -- ⭐ 你要的跳转键位
-          map("n", "gd", vim.lsp.buf.definition, "Go to definition")
           map("n", "gD", vim.lsp.buf.declaration, "Go to declaration")
           map("n", "<Leader>lf", vim.lsp.buf.format, "format buffer")
           map("n", "<Leader>la", vim.lsp.buf.code_action, "Code Action")

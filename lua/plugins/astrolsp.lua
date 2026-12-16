@@ -5,6 +5,28 @@
 -- NOTE: We highly recommend setting up the Lua Language Server (`:LspInstall lua_ls`)
 --       as this provides autocomplete and documentation while editing
 
+local function goto_locations(method)
+  return function()
+    local bufnr = vim.api.nvim_get_current_buf()
+    local cursor = vim.api.nvim_win_get_cursor(0)
+    local from = { bufnr, cursor[1], cursor[2] + 1, 0 }
+    local tagname = vim.fn.expand "<cword>"
+
+    vim.lsp.buf[method] {
+      on_list = function(what)
+        vim.fn.setqflist({}, " ", what)
+        if #what.items == 1 then
+          local winid = vim.fn.bufwinid(bufnr)
+          if winid ~= -1 then vim.fn.settagstack(winid, { items = { { tagname = tagname, from = from } } }, "t") end
+          vim.cmd "cfirst"
+        else
+          vim.cmd "botright copen"
+        end
+      end,
+    }
+  end
+end
+
 ---@type LazySpec
 return {
   "AstroNvim/astrolsp",
@@ -85,6 +107,16 @@ return {
           function() vim.lsp.buf.declaration() end,
           desc = "Declaration of current symbol",
           cond = "textDocument/declaration",
+        },
+        gd = {
+          goto_locations "definition",
+          desc = "Go to definition",
+          cond = "textDocument/definition",
+        },
+        gI = {
+          goto_locations "implementation",
+          desc = "Go to implementation",
+          cond = "textDocument/implementation",
         },
         ["<Leader>uY"] = {
           function() require("astrolsp.toggles").buffer_semantic_tokens() end,
