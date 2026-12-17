@@ -27,18 +27,11 @@ return {
     -- passed to `vim.filetype.add`
     filetypes = {
       -- see `:h vim.filetype.add` for usage
-      extension = {
-        foo = "fooscript",
-      },
       filename = {
-        [".foorc"] = "fooscript",
         ["buf.yaml"] = "buf-config",
         ["buf.gen.yaml"] = "buf-config",
         ["buf.policy.yaml"] = "buf-config",
         ["buf.lock"] = "buf-config",
-      },
-      pattern = {
-        [".*/etc/foo/.*"] = "fooscript",
       },
     },
     -- vim options can be configured here

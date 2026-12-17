@@ -27,9 +27,12 @@ end
 vim.env.CC = "gcc"
 
 vim.opt.shell = "nu"
-vim.opt.shellcmdflag = "-c"
-vim.opt.shellredir = ">%s 2>&1"
-vim.opt.shellquote = '"'
+vim.opt.shelltemp = false
+vim.opt.shellcmdflag = "--stdin --no-newline -c"
+vim.opt.shellredir = "out+err> %s"
+vim.opt.shellpipe = "out+err> %s"
+vim.opt.shellquote = ""
 vim.opt.shellxquote = ""
+vim.opt.shellxescape = ""
 
 require "lazy_setup"
