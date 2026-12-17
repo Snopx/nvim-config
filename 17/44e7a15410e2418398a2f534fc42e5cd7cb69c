@@ -1,0 +1,14 @@
+lazy-lock.json
+  h_2c32423a1a930a 6,30,33,36,38,40
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "1744e7a15410e2418398a2f534fc42e5cd7cb69c",
+  "prompts": {},
+  "humans": {
+    "h_2c32423a1a930a": {
+      "author": "fch <fang.chuhuang@yalla.com>"
+    }
+  }
+}
