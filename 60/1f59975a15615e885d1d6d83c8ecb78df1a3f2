@@ -1,0 +1,24 @@
+lua/plugins/roslyn.lua
+  s_ecf6fc73c9a117::t_24a0858a78cf26 13,15-16,53-67
+  s_ecf6fc73c9a117::t_d8c1f603ac06ed 4,18-21,23,36-39,41-43
+init.lua
+  s_ecf6fc73c9a117::t_d8c1f603ac06ed 30-34,36
+lua/plugins/search_replace.lua
+  s_ecf6fc73c9a117::t_d8c1f603ac06ed 8-9,11-12,14-18,20-25,27-28,30
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "601f59975a15615e885d1d6d83c8ecb78df1a3f2",
+  "prompts": {},
+  "sessions": {
+    "s_ecf6fc73c9a117": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2828f-eda2-7162-a478-a214aae0be83",
+        "model": "group/never-stuck"
+      },
+      "human_author": "fch <fang.chuhuang@yalla.com>"
+    }
+  }
+}
