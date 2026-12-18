@@ -1,0 +1,21 @@
+lua/plugins/git.lua
+  s_cf274e0e8a5ec2::t_a300fcb49996b2 1-14,16-20,22-41,43-48
+  s_cf274e0e8a5ec2::t_92484379845fd0 15,21
+  s_cf274e0e8a5ec2::t_146514533b9214 42
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "ba9f56d917ed6181ffec6bb0d91a30182dd2f598",
+  "prompts": {},
+  "sessions": {
+    "s_cf274e0e8a5ec2": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a287f2-562a-7830-8db4-5a2467564f7a",
+        "model": "group/never-stuck"
+      },
+      "human_author": "fch <fang.chuhuang@yalla.com>"
+    }
+  }
+}
