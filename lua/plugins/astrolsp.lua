@@ -18,7 +18,7 @@ local function goto_locations(method)
         if #what.items == 1 then
           local winid = vim.fn.bufwinid(bufnr)
           if winid ~= -1 then vim.fn.settagstack(winid, { items = { { tagname = tagname, from = from } } }, "t") end
-          vim.cmd "cfirst"
+          vim.cmd "silent cfirst"
         else
           vim.cmd "botright copen"
         end
