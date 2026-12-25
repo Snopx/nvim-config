@@ -1,0 +1,19 @@
+lua/plugins/user.lua
+  s_96d8c4a42899db::t_8347961caaad3e 9-19
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "e3fbd3472052e73ac93a66f454b7283f21d3554a",
+  "prompts": {},
+  "sessions": {
+    "s_96d8c4a42899db": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2ab01-6788-7053-98a7-06738814de61",
+        "model": "group/never-stuck"
+      },
+      "human_author": "fch <fang.chuhuang@yalla.com>"
+    }
+  }
+}
